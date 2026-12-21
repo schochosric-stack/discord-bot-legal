@@ -22,4 +22,4 @@ These Terms of Service may be updated at any time.
 
 ## Contact
 
-For any questions, please contact: [YOUR EMAIL]
+For any questions, please contact: schoch.osric@free.fr
